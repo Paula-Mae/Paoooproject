@@ -1,0 +1,588 @@
+/* Global Reset at Basic Setup 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0; 
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Container para sa buong dashboard */
+#dashboard-container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar Styling (Dark Blue) 
+#sidebar {
+    width: 250px; 
+    min-width: 250px; 
+    background-color: #212529; 
+    color: white;
+    padding-top: 15px; 
+}
+
+/* Profile Area (Dean Pill) 
+#profile-area {
+    padding: 15px 20px;
+}
+
+#profile-pill {
+    background-color: #f8f9fa; 
+    color: #212529;
+    padding: 5px 15px;
+    border-radius: 5px; 
+    display: inline-block;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Navigation Links Styling 
+#menu-list {
+    list-style: none;
+    margin-top: 10px; 
+}
+
+.nav-link {
+    display: block;
+    padding: 8px 20px;
+    color: #ced4da; 
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Style para sa "active" na link (Announcements) - Banayad na Gray 
+.nav-link.active {
+    background-color: #adb5bd; 
+    color: #212529; 
+    font-weight: bold;
+}
+
+/* Main Content Area (Light Gray) 
+#main-content {
+    flex-grow: 1; 
+    background-color: #ced4da; /* Light Gray na katulad ng nasa larawan 
+    padding: 20px;
+}
+
+/* Header (Announcements Title) 
+#main-content header {
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+#main-content h1 {
+    font-size: 24px;
+    color: #212529;
+}
+
+/* Announcements Grid (Para sa dalawang card na magkatabi) 
+#announcements-grid {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px; 
+}
+
+/* Individual Announcement Card Styling 
+.announcement-card {
+    background-color: #e9ecef; /* Mas lighter gray sa loob ng card 
+    border: 1px solid #ced4da; 
+    border-radius: 5px;
+    padding: 20px;
+    width: calc(50% - 10px); 
+    min-width: 300px; 
+    box-shadow: 0 1px 5px rgba(0,0,0,0.1); 
+    display: flex;
+    flex-direction: column;
+}
+
+.date-posted {
+    font-size: 12px;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.announcement-title {
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.announcement-body {
+    flex-grow: 1; /* Mahalaga ito para itulak ang button sa ibaba 
+    margin-bottom: 15px;
+}
+
+.announcement-body p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #495057;
+}
+
+.deadline-info {
+    font-weight: bold;
+    color: #343a40; 
+    margin-top: 10px;
+}
+
+.flag-icon {
+    margin-right: 5px;
+}
+
+/* Forward Button Styling - Flat Green, Naka-Align sa Kaliwa 
+.forward-button {
+    align-self: flex-start; /* Ito ang nag-a-align sa button sa kaliwa 
+    background-color: #28a745; /* Berde 
+    color: white;
+    border: none; /* Ginagawang flat 
+    padding: 5px 25px; 
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: capitalize; /* Adjusted to match the image case "Forward" 
+    transition: background-color 0.2s;
+}
+
+.forward-button:hover {
+    background-color: #218838;
+}
+
+/*
+--- Responsiveness ---
+
+@media (max-width: 992px) {
+    /* Sa mas maliit na screen, gagawing 100% ang lapad ng bawat card 
+    .announcement-card {
+        width: 100%;
+        min-width: unset;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Mobile view adjustments 
+    #sidebar {
+        width: 100%;
+        min-width: 100%;
+        position: relative;
+        height: auto; 
+    }
+
+    #profile-area {
+        display: none; 
+    }
+
+    #main-content {
+        padding: 15px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Global Reset at Basic Setup */
+*/* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0; 
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Container para sa buong dashboard 
+#dashboard-container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar Styling (Dark Blue) 
+#sidebar {
+    width: 250px; 
+    min-width: 250px; 
+    background-color: #212529; 
+    color: white;
+    padding-top: 15px; 
+}
+
+/* Profile Area (Dean Circle - Ginawang Bilog) 
+#profile-area {
+    padding: 15px 20px;
+}
+
+#profile-circle {
+    /* Ginawang Bilog 
+    width: 60px; 
+    height: 60px;
+    background-color: #f8f9fa; 
+    border-radius: 50%; /* Ito ang nagpapabilog 
+    color: #212529;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Navigation Links Styling 
+#menu-list {
+    list-style: none;
+    margin-top: 10px; 
+}
+
+.nav-link {
+    display: block;
+    padding: 8px 20px;
+    color: #ced4da; 
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Style para sa "active" na link (Announcements) - Banayad na Gray 
+.nav-link.active {
+    background-color: #adb5bd; 
+    color: #212529; 
+    font-weight: bold;
+}
+
+/* Main Content Area (Light Gray) 
+#main-content {
+    flex-grow: 1; 
+    background-color: #ced4da; 
+    padding: 20px;
+}
+
+/* Header (Announcements Title) 
+#announcement-header {
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    /* Linya sa ilalim (Katulad ng sa picture) 
+    border-bottom: 1px solid #999; 
+}
+
+#announcement-header h1 {
+    font-size: 24px;
+    color: #212529;
+}
+
+/* Announcements Grid (Layout) 
+#announcements-grid {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px; 
+}
+
+/* Announcement Card Styling 
+.announcement-card {
+    background-color: #e9ecef; 
+    border: 1px solid #ced4da; 
+    border-radius: 5px;
+    padding: 20px;
+    width: calc(50% - 10px); 
+    min-width: 300px; 
+    box-shadow: 0 1px 5px rgba(0,0,0,0.1); 
+    display: flex;
+    flex-direction: column;
+}
+
+/* ... (Ibang styles ng text at deadline ay hindi binago) ... 
+
+.date-posted {
+    font-size: 12px;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.announcement-title {
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.announcement-body {
+    flex-grow: 1; 
+    margin-bottom: 15px;
+}
+
+.deadline-info {
+    font-weight: bold;
+    color: #343a40; 
+    margin-top: 10px;
+}
+
+/* Forward Button Styling (Walang pagbabago sa layout) 
+.forward-button {
+    align-self: flex-start; /* Naka-align sa kaliwa 
+    background-color: #28a745; 
+    color: white;
+    border: none; 
+    padding: 5px 25px; 
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: capitalize; 
+    transition: background-color 0.2s;
+}
+
+.forward-button:hover {
+    background-color: #218838;
+}
+
+
+--- Responsiveness ---
+
+@media (max-width: 992px) {
+    .announcement-card {
+        width: 100%;
+        min-width: unset;
+    }
+}
+
+@media (max-width: 768px) {
+    #sidebar {
+        width: 100%;
+        min-width: 100%;
+        position: relative;
+        height: auto; 
+    }
+    
+
+    #profile-area {
+        /* Ipakita ang profile-circle pero gawing maliit sa mobile sidebar 
+        padding: 10px;
+        text-align: center;
+    }
+    
+    #profile-circle {
+         /* Maliit na bilog sa mobile 
+        width: 40px; 
+        height: 40px;
+        margin: auto;
+    }
+
+    #main-content {
+        padding: 15px;
+    }
+}
+
+
+/* Global Reset at Basic Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0; 
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Container para sa buong dashboard */
+#dashboard-container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar Styling (Dark Blue) */
+#sidebar {
+    width: 250px; 
+    min-width: 250px; 
+    background-color: #212529; 
+    color: white;
+    padding-top: 15px; 
+}
+
+/* Profile Area (Dean Circle) */
+#profile-area {
+    padding: 15px 20px;
+}
+
+#profile-circle {
+    width: 60px; 
+    height: 60px;
+    background-color: #f8f9fa; 
+    border-radius: 50%; 
+    color: #212529;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Navigation Links Styling - Dito ang Pagbabago */
+#menu-list {
+    list-style: none;
+    margin-top: 10px; 
+}
+
+.nav-link {
+    display: block;
+    padding: 8px 20px;
+    color: #ced4da; 
+    text-decoration: none;
+    font-size: 14px;
+    /* Idinagdag ito para maging smooth ang hover effect */
+    transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+/* HOVER EFFECT (Ang idinagdag mo) */
+.nav-link:hover {
+    background-color: #343a40; /* Mas matingkad na dark color */
+    color: white; /* Panatilihin ang white text */
+}
+
+/* Style para sa "active" na link (Announcements) - Banayad na Gray */
+.nav-link.active {
+    background-color: #adb5bd; 
+    color: #212529; 
+    font-weight: bold;
+}
+
+/* Siguraduhin na hindi maaapektuhan ng hover ang active link */
+.nav-link.active:hover {
+    background-color: #adb5bd; /* Panatilihin ang active background */
+    color: #212529; /* Panatilihin ang active text color */
+}
+
+
+/* Main Content Area (Light Gray) */
+#main-content {
+    flex-grow: 1; 
+    background-color: #ced4da; 
+    padding: 20px;
+}
+
+/* Header (Announcements Title) */
+#announcement-header {
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #999; 
+}
+
+#announcement-header h1 {
+    font-size: 24px;
+    color: #212529;
+}
+
+/* Announcements Grid (Layout) */
+#announcements-grid {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px; 
+}
+
+/* Announcement Card Styling */
+.announcement-card {
+    background-color: #e9ecef; 
+    border: 1px solid #ced4da; 
+    border-radius: 5px;
+    padding: 20px;
+    width: calc(50% - 10px); 
+    min-width: 300px; 
+    box-shadow: 0 1px 5px rgba(0,0,0,0.1); 
+    display: flex;
+    flex-direction: column;
+}
+
+/* ... (Ibang styles ng text, deadline, at button ay hindi binago) ... */
+
+.date-posted {
+    font-size: 12px;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.announcement-title {
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.announcement-body {
+    flex-grow: 1; 
+    margin-bottom: 15px;
+}
+
+.deadline-info {
+    font-weight: bold;
+    color: #343a40; 
+    margin-top: 10px;
+}
+
+.forward-button {
+    align-self: flex-start; 
+    background-color: #28a745; 
+    color: white;
+    border: none; 
+    padding: 5px 25px; 
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: capitalize; 
+    transition: background-color 0.2s;
+}
+
+.forward-button:hover {
+    background-color: #218838;
+}
+
+/*
+--- Responsiveness ---
+*/
+@media (max-width: 992px) {
+    .announcement-card {
+        width: 100%;
+        min-width: unset;
+    }
+}
+
+@media (max-width: 768px) {
+    #sidebar {
+        width: 100%;
+        min-width: 100%;
+        position: relative;
+        height: auto; 
+    }
+
+    #profile-area {
+        padding: 10px;
+        text-align: center;
+    }
+    
+    #profile-circle {
+        width: 40px; 
+        height: 40px;
+        margin: auto;
+    }
+
+    #main-content {
+        padding: 15px;
+    }
+}

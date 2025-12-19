@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submitted Proposals</title>
+    <link rel="stylesheet" href="Proposal.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="user-info">
+                <div class="user-icon">Dean</div>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-link">Profile</a>
+                <a href="#" class="nav-link">Announcements</a>
+                <a href="#" class="nav-link active">Submitted Proposals</a>
+                <a href="#" class="nav-link">Notifications</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h1>Submitted Proposals from Researchers</h1>
+            </header>
+
+            <div class="proposal-controls">
+                <div class="search-group">
+                    <label for="search-input">Search:</label>
+                    <input type="text" id="search-input" placeholder="Search..." onkeyup="filterProposals()">
+                </div>
+                <div class="filter-group">
+                    <label for="filter-department">Filter Department:</label>
+                    <select id="filter-department" onchange="filterProposals()">
+                        <option value="All">All</option>
+                        <option value="IT">IT</option>
+                        <option value="Engineering">Engineering</option>
+                        <option value="Science">Science</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table id="proposals-table">
+                    <thead>
+                        <tr>
+                            <th>Proposal Title</th>
+                            <th>Submitter</th>
+                            <th>Department</th>
+                            <th>Status</th>
+                            <th>Revision Counter</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="Proposal.js"></script>
+</body>
+</html>

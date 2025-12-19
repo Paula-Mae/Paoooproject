@@ -1,0 +1,320 @@
+:root {
+    --dark-blue: #2c3e50;
+    --light-grey: #ecf0f1;
+    --medium-grey: #bdc3c7;
+    --content-bg: #8c8c8c;
+    --primary-color: #27ae60; /* Green for Approve */
+    --secondary-color: #e74c3c; /* Red for Send Back */
+    --text-color: #34495e;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--light-grey);
+    padding: 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-height: 90vh; /* Set a minimum height */
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Header Styling --- */
+.header {
+    display: flex;
+    padding: 10px 20px;
+    background-color: white;
+    border-bottom: 1px solid var(--medium-grey);
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.header-info, .revision-controls, .title-info {
+    display: flex;
+    gap: 15px;
+    font-size: 0.9em;
+    color: var(--text-color);
+}
+
+.revision-controls span {
+    cursor: pointer;
+    padding: 2px 5px;
+}
+
+.revision-controls .active-rev {
+    font-weight: bold;
+    color: var(--dark-blue);
+    border-bottom: 2px solid var(--dark-blue);
+}
+
+.title-info {
+    margin-left: auto; /* Push to the right */
+}
+
+.title-text {
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* --- Main Layout and Sidebar Styling --- */
+.main-layout {
+    display: flex;
+    flex: 1; /* Take up remaining vertical space */
+}
+
+.sidebar {
+    width: 200px;
+    background-color: var(--dark-blue);
+    color: white;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100%; /* Ensure sidebar takes full height */
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px 30px 20px;
+    font-size: 1.1em;
+}
+
+.profile-icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 60%;
+    background-color: white;
+    color: var(--dark-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 10px;
+    margin-left: 25px;
+}
+
+.nav-item {
+    padding: 10px 20px;
+    color: var(--light-grey);
+    text-decoration: none;
+    transition: background-color 0.3s;
+    border-left: 3px solid transparent;
+}
+
+.nav-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-item.active {
+    background-color: var(--light-grey);
+    color: var(--dark-blue);
+    font-weight: bold;
+    border-left-color: white;
+}
+
+/* --- Content Area Styling --- */
+.content-area {
+    flex: 1;
+    display: grid;
+    /* Use grid to define main content viewer and comments sidebar */
+    grid-template-columns: 3fr 1fr; /* Content: 3 parts, Comments: 1 part */
+    padding: 20px;
+    gap: 20px;
+    min-width: 0; /* Prevents overflow issues */
+}
+
+.content-viewer {
+    background-color: var(--content-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2em;
+    color: white;
+    font-style: italic;
+    border-radius: 5px;
+    padding: 20px;
+    min-height: 500px;
+}
+
+.comments-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 250px; /* Minimum width for comments sidebar */
+}
+
+/* Comments Display */
+.comments-display {
+    background-color: var(--light-grey);
+    padding: 15px;
+    border-radius: 5px;
+    flex: 1; /* Take up available space above input */
+    min-height: 150px;
+}
+
+.comments-title {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    color: var(--dark-blue);
+}
+
+#comments-list {
+    list-style: none; /* Remove default list style */
+    padding-left: 0;
+    font-size: 0.9em;
+}
+
+/* Comment Input */
+.comment-input-section {
+    background-color: var(--light-grey);
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.comment-input-section label {
+    font-size: 0.9em;
+    display: block;
+    margin-bottom: 5px;
+}
+
+#new-comment {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    border: 1px solid var(--medium-grey);
+    border-radius: 3px;
+    resize: vertical;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#add-comment-btn, .action-btn {
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#add-comment-btn {
+    background-color: var(--medium-grey);
+    color: var(--dark-blue);
+}
+
+#add-comment-btn:hover {
+    background-color: #b0b0b0;
+}
+
+.action-btn.primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.action-btn.secondary {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.action-btn:hover {
+    filter: brightness(1.1);
+}
+
+
+/* --- Responsiveness (Media Queries) --- */
+
+/* Adjust layout for mid-size screens (e.g., tablets) */
+@media (max-width: 1024px) {
+    .content-area {
+        grid-template-columns: 2fr 1fr; /* More space for comments still */
+    }
+}
+
+/* Adjust layout for small screens (e.g., phones) */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        flex-direction: row; /* Stack nav items horizontally */
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+        border-bottom: 5px solid white;
+    }
+
+    .user-profile {
+        padding: 5px 10px;
+        order: -1; /* Move profile to the start */
+        flex-basis: 100%; /* Take full width */
+        justify-content: center;
+    }
+
+    .nav-item {
+        padding: 5px 10px;
+        border-left: none;
+        border-bottom: 3px solid transparent;
+        font-size: 0.85em;
+    }
+
+    .nav-item.active {
+        border-left: none;
+        border-bottom-color: var(--dark-blue);
+    }
+    
+    .main-layout {
+        flex-direction: column; /* Stack main content vertically */
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .title-info {
+        margin-left: 0;
+    }
+
+    .content-area {
+        grid-template-columns: 1fr; /* Stack content viewer and comments vertically */
+    }
+
+    .comments-sidebar {
+        /* In small view, move Add Comment button next to the two action buttons */
+        order: -1; /* Move comments section to the top */
+    }
+
+    .actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .actions button {
+        flex: 1 1 45%; /* Allow buttons to wrap and take up about half width */
+        margin: 5px 0;
+    }
+    
+    #add-comment-btn {
+        order: -1; /* Position 'Add Comment' at the start of the row */
+        flex: 1 1 100%; /* Make it full width */
+    }
+}

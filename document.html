@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Review System</title>
+    <link rel="stylesheet" href="DocumentReview.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="header-info">
+                <span id="name-display">Juan Dela Cruz</span>
+                <span id="dept-display">IT Department</span>
+            </div>
+            <div class="revision-controls">
+                <span>[Base Version]</span>
+                <span class="active-rev">[Revision 1]</span>
+                <span>[Revision 2]</span>
+            </div>
+            <div class="title-info">
+                <span class="title-text">"Title"</span>
+                <span class="revision-count">Revision count: 3</span>
+            </div>
+        </header>
+
+        <main class="main-layout">
+            <nav class="sidebar">
+                <div class="user-profile">
+                    <div class="profile-icon">Dean</div>
+                    <span></span>
+                </div>
+                <a href="#" class="nav-item active">Announcements</a>
+                <a href="#" class="nav-item">Submitted Proposals</a>
+                <a href="#" class="nav-item">Notifications</a>
+            </nav>
+
+            <div class="content-area">
+                <div class="content-viewer">
+                
+                </div>
+
+                <aside class="comments-sidebar">
+                    <div class="comments-display">
+                        <span class="comments-title">Comments</span>
+                        <ul id="comments-list">
+                            <li>• Comment 1</li>
+                            <li>• Comment 2</li>
+                        </ul>
+                    </div>
+
+                    <div class="comment-input-section">
+                        <label for="new-comment">Write your comment here...</label>
+                        <textarea id="new-comment" placeholder="Type your feedback..."></textarea>
+                    </div>
+
+                    <div class="actions">
+                        <button id="add-comment-btn">Add Comment</button>
+                        <button id="approve-btn" class="action-btn primary">Approve</button>
+                        <button id="send-back-btn" class="action-btn secondary">Send Back for Revision</button>
+                    </div>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script src="DocumentReview.js"></script>
+</body>
+</html>
